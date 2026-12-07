@@ -15,7 +15,7 @@ Guia público de referência. Ele não concede acesso ao painel nem autoriza a p
 | Bali Fiat | [DealerSpace](https://admin.appdealersites.com.br/login) → Fiat Bali → Home | [SIA](https://www.bali.com.br/bali-fiat-sia), [SCIA](https://www.bali.com.br/bali-fiat-scia), [SAAN](https://www.bali.com.br/bali-fiat-saan) |
 | Bali Jeep | [DealerSpace](https://admin.appdealersites.com.br/login) → site Bali Jeep → Home | [SAAN](https://www.balijeep.com.br/), [Park Sul](https://www.balijeep.com.br/bali-jeep-park-sul) |
 | Bali RAM | [DealerSpace](https://admin.appdealersites.com.br/login) → site Bali RAM → Home | [SAAN](https://www.baliram.com.br/) |
-| Bali BYD | URL administrativa específica e fluxo interno não confirmados. Confirme o painel e a permissão com o responsável antes de gravar. | [Home Bali BYD](https://www.balibyd.com.br/) |
+| Bali BYD | [DealerSpace](https://admin.appdealersites.com.br/login) → site **BYD Bali** → Home. A presença no módulo Banners foi confirmada; confira suas permissões e os campos antes de gravar. | [Home Bali BYD](https://www.balibyd.com.br/) |
 
 No DealerSpace, use seu login autorizado ou aguarde o responsável entrar. Não guarde credenciais em Git, ClickUp ou capturas.
 
